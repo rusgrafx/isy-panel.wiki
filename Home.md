@@ -32,4 +32,4 @@ Here's a quick quiz for you: Does it make much sense to you to show Master Bedro
 If you answered "No" to at least one of the above questions then ISY Panel might be right for you.
 
 
-See [Screenshots](Screenshots) and [TableOfContent](TableOfContent) for more information.
+See [Screenshots](Screenshots) and [Project Structure](Project-Structure) for more information.
